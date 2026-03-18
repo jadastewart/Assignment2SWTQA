@@ -7,7 +7,7 @@ def calcBmi(weight, height):
     return (weight * 703) / (height ** 2)
 
 def determineCat(bmi):
-    if bmi < 18.5:
+    if bmi < 18.6:
         return "Underweight"
     elif bmi < 25:
         return "Normal weight"
